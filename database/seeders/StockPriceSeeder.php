@@ -1,0 +1,173 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\StockPrice;
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+
+class StockPriceSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        $stocks = [
+            [
+                'symbol' => 'AAPL',
+                'name' => 'Apple Inc.',
+                'price' => 150.25,
+                'previous_price' => 148.50,
+                'change' => 1.75,
+                'change_percent' => 1.18,
+                'volume' => 45000000,
+                'high' => 152.00,
+                'low' => 147.80,
+                'open' => 148.50,
+                'market_cap' => 2400000000000,
+                'currency' => 'USD',
+                'last_updated' => now(),
+            ],
+            [
+                'symbol' => 'GOOGL',
+                'name' => 'Alphabet Inc.',
+                'price' => 2850.75,
+                'previous_price' => 2820.30,
+                'change' => 30.45,
+                'change_percent' => 1.08,
+                'volume' => 1200000,
+                'high' => 2865.00,
+                'low' => 2815.20,
+                'open' => 2820.30,
+                'market_cap' => 1900000000000,
+                'currency' => 'USD',
+                'last_updated' => now(),
+            ],
+            [
+                'symbol' => 'MSFT',
+                'name' => 'Microsoft Corporation',
+                'price' => 310.45,
+                'previous_price' => 308.90,
+                'change' => 1.55,
+                'change_percent' => 0.50,
+                'volume' => 25000000,
+                'high' => 312.80,
+                'low' => 307.50,
+                'open' => 308.90,
+                'market_cap' => 2300000000000,
+                'currency' => 'USD',
+                'last_updated' => now(),
+            ],
+            [
+                'symbol' => 'TSLA',
+                'name' => 'Tesla, Inc.',
+                'price' => 825.60,
+                'previous_price' => 835.20,
+                'change' => -9.60,
+                'change_percent' => -1.15,
+                'volume' => 18000000,
+                'high' => 845.00,
+                'low' => 820.30,
+                'open' => 835.20,
+                'market_cap' => 820000000000,
+                'currency' => 'USD',
+                'last_updated' => now(),
+            ],
+            [
+                'symbol' => 'AMZN',
+                'name' => 'Amazon.com, Inc.',
+                'price' => 3250.80,
+                'previous_price' => 3280.45,
+                'change' => -29.65,
+                'change_percent' => -0.90,
+                'volume' => 8000000,
+                'high' => 3295.00,
+                'low' => 3245.20,
+                'open' => 3280.45,
+                'market_cap' => 1650000000000,
+                'currency' => 'USD',
+                'last_updated' => now(),
+            ],
+            [
+                'symbol' => 'META',
+                'name' => 'Meta Platforms, Inc.',
+                'price' => 285.75,
+                'previous_price' => 290.20,
+                'change' => -4.45,
+                'change_percent' => -1.53,
+                'volume' => 15000000,
+                'high' => 295.00,
+                'low' => 282.50,
+                'open' => 290.20,
+                'market_cap' => 760000000000,
+                'currency' => 'USD',
+                'last_updated' => now(),
+            ],
+            [
+                'symbol' => 'NVDA',
+                'name' => 'NVIDIA Corporation',
+                'price' => 485.30,
+                'previous_price' => 475.80,
+                'change' => 9.50,
+                'change_percent' => 2.00,
+                'volume' => 22000000,
+                'high' => 490.00,
+                'low' => 472.50,
+                'open' => 475.80,
+                'market_cap' => 1200000000000,
+                'currency' => 'USD',
+                'last_updated' => now(),
+            ],
+            [
+                'symbol' => 'NFLX',
+                'name' => 'Netflix, Inc.',
+                'price' => 425.60,
+                'previous_price' => 430.25,
+                'change' => -4.65,
+                'change_percent' => -1.08,
+                'volume' => 6000000,
+                'high' => 435.00,
+                'low' => 420.80,
+                'open' => 430.25,
+                'market_cap' => 190000000000,
+                'currency' => 'USD',
+                'last_updated' => now(),
+            ],
+            [
+                'symbol' => 'ADBE',
+                'name' => 'Adobe Inc.',
+                'price' => 520.45,
+                'previous_price' => 515.80,
+                'change' => 4.65,
+                'change_percent' => 0.90,
+                'volume' => 3500000,
+                'high' => 525.00,
+                'low' => 512.50,
+                'open' => 515.80,
+                'market_cap' => 250000000000,
+                'currency' => 'USD',
+                'last_updated' => now(),
+            ],
+            [
+                'symbol' => 'CRM',
+                'name' => 'Salesforce, Inc.',
+                'price' => 195.80,
+                'previous_price' => 198.45,
+                'change' => -2.65,
+                'change_percent' => -1.33,
+                'volume' => 12000000,
+                'high' => 200.00,
+                'low' => 192.50,
+                'open' => 198.45,
+                'market_cap' => 190000000000,
+                'currency' => 'USD',
+                'last_updated' => now(),
+            ],
+        ];
+
+        foreach ($stocks as $stock) {
+            StockPrice::create($stock);
+        }
+    }
+}
